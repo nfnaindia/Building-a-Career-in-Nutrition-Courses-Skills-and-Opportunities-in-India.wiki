@@ -10,7 +10,7 @@ Nutrition education in India is available at multiple levels, ranging from short
 
 ### Exploring Nutrition Courses in India
 
-Students looking for structured academic and professional training often begin by researching[nutrition courses in india](https://nfna.in/) that align with their career objectives. These courses are designed to cover core subjects such as human physiology, macronutrients and micronutrients, therapeutic diets, food safety, and nutritional assessment. Many programs also include case studies, internships, and practical assignments, enabling learners to apply their knowledge in real-world scenarios. Choosing the right course helps build a strong foundation and opens doors to diverse career opportunities.
+Students looking for structured academic and professional training often begin by researching [nutrition courses in india](https://nfna.in/) that align with their career objectives. These courses are designed to cover core subjects such as human physiology, macronutrients and micronutrients, therapeutic diets, food safety, and nutritional assessment. Many programs also include case studies, internships, and practical assignments, enabling learners to apply their knowledge in real-world scenarios. Choosing the right course helps build a strong foundation and opens doors to diverse career opportunities.
 
 ### The Rise of Online Learning in Nutrition
 
